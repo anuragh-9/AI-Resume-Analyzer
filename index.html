@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ResumeIQ – AI Resume Analyzer</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">⚡</span>
+      <span class="brand-name">ResumeIQ</span>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="analyzer.html" class="btn-nav">Analyze Now</a>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">AI-Powered · Free · Instant</div>
+      <h1 class="hero-title">
+        Beat the ATS.<br/>
+        <span class="gradient-text">Land the Interview.</span>
+      </h1>
+      <p class="hero-sub">
+        Upload your resume and get a detailed ATS compatibility score, keyword analysis, and AI-powered suggestions — in seconds.
+      </p>
+      <div class="hero-actions">
+        <a href="analyzer.html" class="btn-primary">
+          <span>Analyze My Resume</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn-ghost">See how it works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">ATS Accuracy</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">&lt;10s</span><span class="stat-label">Analysis Time</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">8</span><span class="stat-label">Insight Categories</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="score-card-demo">
+        <div class="demo-header">
+          <span class="demo-dot red"></span>
+          <span class="demo-dot yellow"></span>
+          <span class="demo-dot green"></span>
+          <span class="demo-title">ATS Analysis</span>
+        </div>
+        <div class="demo-score-ring">
+          <svg viewBox="0 0 120 120" width="120" height="120">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(79,70,229,0.15)" stroke-width="10"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#scoreGrad)" stroke-width="10"
+              stroke-dasharray="251" stroke-dashoffset="45" stroke-linecap="round"
+              transform="rotate(-90 60 60)"/>
+            <defs>
+              <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#4F46E5"/>
+                <stop offset="100%" stop-color="#7C3AED"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="demo-score-num">82</div>
+        </div>
+        <div class="demo-chips">
+          <span class="chip green">✓ Strong Impact Verbs</span>
+          <span class="chip green">✓ Quantified Achievements</span>
+          <span class="chip yellow">⚠ Missing Keywords</span>
+          <span class="chip red">✗ No Summary Section</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="section-label">What you get</div>
+    <h2 class="section-title">Everything you need to<br/><span class="gradient-text">optimize your resume</span></h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#4F46E5,#7C3AED)">🎯</div>
+        <h3>ATS Score</h3>
+        <p>Get a 0–100 compatibility score showing how well your resume performs against Applicant Tracking Systems.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#0EA5E9,#6366F1)">🔍</div>
+        <h3>Keyword Analysis</h3>
+        <p>Discover missing keywords that recruiters and ATS systems look for in your industry and role.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#22C55E,#16A34A)">✅</div>
+        <h3>Strengths & Gaps</h3>
+        <p>Understand what's working in your resume and where you need to improve to stand out.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#F59E0B,#EF4444)">✍️</div>
+        <h3>Grammar Check</h3>
+        <p>Catch grammar and tone issues that might undermine your professional credibility.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#EC4899,#8B5CF6)">📊</div>
+        <h3>Analysis History</h3>
+        <p>Track all your previous analyses in one place and see your progress over time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#14B8A6,#3B82F6)">📄</div>
+        <h3>PDF Export</h3>
+        <p>Download your complete analysis as a PDF to share with mentors or keep for reference.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-label">Simple process</div>
+    <h2 class="section-title">Get results in <span class="gradient-text">3 steps</span></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Upload or Paste</h3>
+        <p>Paste your resume text or upload a PDF/DOCX file directly.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>AI Analysis</h3>
+        <p>Gemini AI scans your resume against ATS criteria and best practices.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Get Insights</h3>
+        <p>Receive a detailed report with actionable improvements instantly.</p>
+      </div>
+    </div>
+    <div class="cta-center">
+      <a href="analyzer.html" class="btn-primary">Start Analyzing Free</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="brand-icon">⚡</span> ResumeIQ
+    </div>
+    <p>Built with Gemini AI · Open Source · No data stored on servers</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
